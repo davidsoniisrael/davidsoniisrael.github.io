@@ -52,7 +52,7 @@ nav.top .wrap{display:flex;align-items:center;gap:18px;height:58px}
 </style>
 <nav class="top"><div class="wrap">
   <span class="mark">David Israel</span>
-  <div class="links"><a href="#command-centre">Command centre</a><a class="opt" href="#bulletin">Bulletin</a><a class="opt" href="#templates">Templates</a><a href="#claude">How I work</a><a href="#contact">Contact</a></div>
+  <div class="links"><a href="#command-centre">Command centre</a><a class="opt" href="#home-tracker">Home tracker</a><a class="opt" href="#bulletin">Bulletin</a><a class="opt" href="#templates">Templates</a><a href="#claude">How I work</a><a href="#contact">Contact</a></div>
 </div></nav>
 
 <header class="hero"><div class="wrap">
@@ -67,7 +67,7 @@ nav.top .wrap{display:flex;align-items:center;gap:18px;height:58px}
   <div class="facts">
     <div><b>3+ yrs</b><span>executive &amp; admin support</span></div>
     <div><b>Daily</b><span>research bulletin for my principal</span></div>
-    <div><b>Live</b><span>command centre I built &amp; run</span></div>
+    <div><b>2 live</b><span>tools I built &amp; run daily</span></div>
     <div><b>40+</b><span>staff recruited &amp; onboarded</span></div>
   </div>
 </div></header>
@@ -89,30 +89,60 @@ nav.top .wrap{display:flex;align-items:center;gap:18px;height:58px}
 </style>
 <section class="band" id="command-centre"><div class="wrap">
   <p class="kicker">Case study</p>
-  <h2 style="font-size:clamp(30px,4vw,44px)">A live command centre for my principal and me</h2>
-  <p class="lede">A private web app I designed and built with Claude, then deployed and secured myself. My principal and I both use it, and every change syncs between us in seconds.</p>
+  <h2 style="font-size:clamp(30px,4vw,44px)">A live priority command centre for my principal and me</h2>
+  <p class="lede">A private web app I designed and built with Claude, then deployed and secured myself. One list, in the order things should be done, and every change syncs between us in seconds.</p>
   <div class="case">
     <div>
       <h3>The problem</h3>
-      <p>Requests, approvals, reminders and travel were spread across email and WhatsApp. Nothing showed both of us the same picture, and important items could slip.</p>
+      <p>Requests reached us on WhatsApp, email and in passing. There was no shared view of what mattered most, so urgent items competed with small ones and things could slip.</p>
       <h3>What I built</h3>
       <ul>
-        <li><b>For him:</b> a simple view with four parts: Priorities, In progress, Done and Reminders. Decisions come with my recommendation, cost and deadline, and he approves in one tap.</li>
-        <li><b>For me:</b> a request inbox, task board, decision queue, reminders, travel checklists (visa, flights, hotel, transport, data) and the daily bulletin.</li>
-        <li><b>Priorities everywhere:</b> High, Normal and Low on every item, with overdue work flagged and a "Top priorities" view across everything.</li>
+        <li><b>One ranked list:</b> tasks sit in colour-coded Top, Medium and Low bands. We drag tiles to reorder, and deadlines turn amber, then red.</li>
+        <li><b>Smart add:</b> type a plain sentence such as "Lunch with the Accra team Monday 21st at 12" and it becomes a dated task in the right band.</li>
+        <li><b>Decisions in one tap:</b> my recommendation and cost sit on the card, and he approves, declines or asks to discuss.</li>
+        <li><b>Reminders both ways:</b> a one-tap Remind button each way, plus deadline alerts for anything late or due within 24 hours.</li>
       </ul>
       <h3>How</h3>
-      <p>I worked with Claude to design and write the app, then set up hosting, Google sign-in and a database locked by security rules to our two accounts only. Confidential deal information stays out by design.</p>
+      <p>I worked with Claude to design and write the app, then set up hosting, Google sign-in and a database locked by security rules so only the two of us can edit. Confidential deal information stays out by design.</p>
       <div class="stack"><span>Claude</span><span>GitHub Pages</span><span>Firebase Auth</span><span>Firestore</span><span>Security rules</span></div>
-      <p style="margin-top:18px"><a class="btn" href="https://davidsoniisrael.github.io/command-center/">Try the interactive demo</a></p>
+      <p style="margin-top:18px"><a class="btn" href="demo/priorities.html">Try the interactive demo</a></p>
     </div>
     <div class="shots">
       <div class="shot-row">
-        <div><div class="frame"><img src="cc-principal_1.webp" alt="Principal's Priorities view with decisions to approve and tasks grouped by priority" width="1600" height="1025" loading="lazy"></div><p class="cap">Principal's view: decisions first, then work by priority.</p></div>
-        <div><div class="frame"><img src="cc-mobile_1.webp" alt="The same view on a phone, with tabs along the bottom" width="600" height="1200" loading="lazy"></div><p class="cap">On his phone.</p></div>
+        <div><div class="frame"><img src="pc-desktop.webp" alt="Priorities view: an add-task box, deadline alerts, and numbered tasks in a red Top priority band with status and Remind buttons" width="1600" height="1221" loading="lazy"></div><p class="cap">One list, ranked, with deadline alerts on top.</p></div>
+        <div><div class="frame"><img src="pc-mobile.webp" alt="The same priority list on a phone" width="600" height="1298" loading="lazy"></div><p class="cap">On his phone.</p></div>
       </div>
-      <div><div class="frame"><img src="cc-assistant_1.webp" alt="Assistant's Today view with top priorities, overdue flags and reminders due" width="1600" height="1025" loading="lazy"></div><p class="cap">My view: top priorities across tasks, reminders and decisions.</p></div>
       <p class="cap">Screenshots use sample data and a placeholder name.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="home-tracker"><div class="wrap">
+  <p class="kicker">Case study</p>
+  <h2 style="font-size:clamp(30px,4vw,44px)">Running my principal's household from one page</h2>
+  <p class="lede">Light, fuel, household staff, car papers and salaries were tracked across separate spreadsheets and chats. I built a private Home page that pulls them together and flags what needs attention.</p>
+  <div class="case">
+    <div>
+      <h3>What it does</h3>
+      <ul>
+        <li><b>Type it once:</b> "Light 1,245 units left" or "Fuel 70k, 57.8 L, odometer 86,450" goes straight to the right tracker, with Undo.</li>
+        <li><b>Light:</b> a weekly meter reading gives units left, usage per week and the date it will run out.</li>
+        <li><b>Fuel:</b> every fill-up, with litres, price per litre, monthly spend and cost per mile from the odometer.</li>
+        <li><b>Staff:</b> the cleaner's Mon/Wed/Fri checklist, which I verify myself, and the chef's weekly visit.</li>
+        <li><b>Papers and bills:</b> day countdowns that turn amber at 60 days and red at 30, plus salary reminders in the last week of the month.</li>
+      </ul>
+      <h3>How</h3>
+      <p>Built with Claude on the same private stack as the command centre. I imported months of history from the old spreadsheets in one step. The public code holds no personal data: everything lives in the locked database.</p>
+      <div class="stack"><span>Claude</span><span>Firestore</span><span>Natural-language input</span><span>Data import</span></div>
+      <p style="margin-top:18px"><a class="btn" href="demo/home.html">Try the interactive demo</a></p>
+    </div>
+    <div class="shots">
+      <div class="shot-row">
+        <div><div class="frame"><img src="home-desktop.webp" alt="Home page with a Log box, alerts for staff checks and expiring internet bills, and light usage stats with a weekly chart" width="1600" height="1248" loading="lazy"></div><p class="cap">Alerts first, then each tracker.</p></div>
+        <div><div class="frame"><img src="home-mobile.webp" alt="The Home page on a phone" width="600" height="1298" loading="lazy"></div><p class="cap">On a phone.</p></div>
+      </div>
+      <div><div class="frame"><img src="home-staff.webp" alt="Staff cards for the cleaner and chef, and papers with day countdowns, one in red at 22 days" width="1600" height="1309" loading="lazy"></div><p class="cap">Staff this week, and papers counting down to expiry.</p></div>
+      <p class="cap">Screenshots and demo use sample data and placeholder names.</p>
     </div>
   </div>
 </div></section>
@@ -238,7 +268,7 @@ nav.top .wrap{display:flex;align-items:center;gap:18px;height:58px}
   <div class="claude">
     <div><h3>Research</h3><p>Daily bulletin research and drafting, background notes before meetings, quick answers verified at the source.</p></div>
     <div><h3>Writing</h3><p>First drafts of emails, recaps and documents that I then edit in my principal's voice.</p></div>
-    <div><h3>Building</h3><p>The command centre, templates and trackers. I'm now using Claude Code to build and maintain small tools.</p></div>
+    <div><h3>Building</h3><p>The command centre, the household tracker, templates and trackers. I'm now using Claude Code to build and maintain small tools.</p></div>
     <div><h3>Agentic tasks</h3><p>Having Claude work in the browser to update profiles and fill in details, always checked before anything is saved.</p></div>
     <div><h3>Organising</h3><p>Turning messy inputs (messages, notes, files) into prioritised tasks and clear plans.</p></div>
     <div><h3>Judgement stays mine</h3><p>Every figure checked, and nothing confidential put into tools that aren't approved for it.</p></div>
