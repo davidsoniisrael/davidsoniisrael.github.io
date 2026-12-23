@@ -13,12 +13,14 @@
    PICTURE: the live command centre, then real-format documents (brief, travel pack)
    COLOUR and TYPE: paper or graphite, ink, one periwinkle accent; Newsreader headings, Inter Tight text
    LAYOUT: hero, work sections, templates side by side, how I work, experience, contact */
-:root{color-scheme:light dark;--bg:light-dark(#f7f6f3,#0c0c0e);--pane:light-dark(#fff,#141417);--ink:light-dark(#141418,#ececef);--mute:light-dark(#62636d,#9293a0);--line:light-dark(#e3e2dd,#26262c);--acc:light-dark(#3b4bd8,#8b98ff);--accs:light-dark(#eef0ff,#1b1e3a);--bad:light-dark(#b42318,#ff8a80)}
+:root{color-scheme:light dark;--bg:light-dark(#f8f5ee,#0e1524);--pane:light-dark(#fffdf9,#141d30);--ink:light-dark(#14203a,#f1ece2);--mute:light-dark(#5e6675,#a7aebb);--line:light-dark(#e6ddcc,#26324a);--acc:light-dark(#9a7034,#d4ad6b);--accs:light-dark(#f3ead9,#2a2a26);--bad:light-dark(#b42318,#ff8a80)}
+a{color:var(--ink);text-decoration-color:var(--acc);text-underline-offset:3px}
+.kicker{color:var(--acc)!important;letter-spacing:.06em;text-transform:uppercase;font-size:12.5px!important;font-weight:600!important}
+body{background-image:linear-gradient(var(--acc),var(--acc));background-size:100% 4px;background-repeat:no-repeat}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Inter Tight",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.01em}
-a{color:var(--acc)}
 .wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,18px)}
 .band{padding:clamp(40px,6vw,84px) 0;border-top:1px solid var(--line)}
 .kicker{font-size:14px;color:var(--mute);font-weight:500;margin:0 0 10px}
@@ -52,7 +54,7 @@ nav.top .wrap{display:flex;align-items:center;gap:18px;height:58px}
 </style>
 <nav class="top"><div class="wrap">
   <span class="mark">David Israel</span>
-  <div class="links"><a href="#command-centre">Command centre</a><a class="opt" href="#home-tracker">Home tracker</a><a class="opt" href="#bulletin">Bulletin</a><a class="opt" href="#templates">Templates</a><a href="#claude">How I work</a><a href="#contact">Contact</a></div>
+  <div class="links"><a href="#command-centre">Command centre</a><a class="opt" href="#home-tracker">Home tracker</a><a class="opt" href="#bulletin">Bulletin</a><a class="opt" href="#real-estate">Real estate</a><a class="opt" href="#templates">Templates</a><a href="#claude">How I work</a><a href="#contact">Contact</a></div>
 </div></nav>
 
 <header class="hero"><div class="wrap">
@@ -65,10 +67,10 @@ nav.top .wrap{display:flex;align-items:center;gap:18px;height:58px}
     <a class="btn" href="https://www.linkedin.com/in/david-israel-b7761a2b2">LinkedIn</a>
   </div>
   <div class="facts">
-    <div><b>3+ yrs</b><span>executive &amp; admin support</span></div>
-    <div><b>Daily</b><span>research bulletin for my principal</span></div>
-    <div><b>2 live</b><span>tools I built &amp; run daily</span></div>
-    <div><b>40+</b><span>staff recruited &amp; onboarded</span></div>
+    <div><b>14</b><span>meetings managed each week</span></div>
+    <div><b>30</b><span>trips booked across Africa &amp; Europe</span></div>
+    <div><b>125+</b><span>daily research briefings written</span></div>
+    <div><b>80</b><span>real estate deals supported to close</span></div>
   </div>
 </div></header>
 
@@ -187,6 +189,28 @@ nav.top .wrap{display:flex;align-items:center;gap:18px;height:58px}
   </div>
 </div></section>
 
+<section class="band" id="real-estate"><div class="wrap">
+  <p class="kicker">Real estate · Jun 2024 – Jan 2026</p>
+  <h2 style="font-size:clamp(30px,4vw,44px)">Keeping a busy realtor's pipeline moving</h2>
+  <p class="lede">As full-time EA to the founder of RealEstateWithDammyU (now ILEMI REALTY), I ran his calendar, the property viewings and the follow-ups that turn interest into sales, and I produced content for the brand's Instagram.</p>
+  <div class="case">
+    <div>
+      <h3>By the numbers</h3>
+      <ul>
+        <li><b>100+</b> property inspections and <b>200+</b> site visits coordinated.</li>
+        <li><b>80</b> deals supported to close between May and August 2025, by keeping every lead's next step and date current.</li>
+        <li>Property videos and ad copy for an Instagram page of <b>14.8K</b> followers.</li>
+      </ul>
+      <h3>How</h3>
+      <p>One tracker for every lead and viewing, reminders before each follow-up, and the message triage system below so no enquiry waited.</p>
+      <div class="stack"><span>Lead tracking</span><span>Scheduling</span><span>Video &amp; ad copy</span><span>Instagram</span></div>
+    </div>
+    <div class="shots">
+      <div><div class="frame"><img src="re-instagram.webp" alt="The realestatewithdammyu Instagram profile, verified, with 14.8K followers and pinned property posts from 2024" width="965" height="835" loading="lazy"></div><p class="cap">The brand's Instagram; the pinned posts are from my time there.</p></div>
+    </div>
+  </div>
+</div></section>
+
 <section class="band" id="triage"><div class="wrap">
   <p class="kicker">Automation</p>
   <h2 style="font-size:clamp(30px,4vw,44px)">An AI-assisted message triage system</h2>
@@ -295,8 +319,8 @@ footer .small{color:var(--mute);font-size:14px;margin-top:28px}
   <p class="kicker">Experience</p>
   <h2 style="font-size:clamp(30px,4vw,44px)">Where I've done this work</h2>
   <div class="tl">
-    <div><span>Apr 2026 – now</span><p><b>Executive Assistant to a Senior Investment Professional</b>, multilateral development finance institution · Hybrid, Lagos</p></div>
-    <div><span>Jun 2024 – Jan 2026</span><p><b>Executive Assistant</b>, RealEstateWithDammyU · Hybrid, Lagos</p></div>
+    <div><span>Apr 2026 – now</span><p><b>Executive Assistant to a Senior Investment Professional</b>, multilateral development finance institution · Full-time, hybrid, Lagos: ~14 meetings a week, 30 trips, a daily briefing</p></div>
+    <div><span>Jun 2024 – Jan 2026</span><p><b>Executive Assistant</b>, RealEstateWithDammyU · Full-time, hybrid, Lagos: 100+ inspections, 200+ site visits, 80 deals supported to close</p></div>
     <div><span>2024 – 2025</span><p><b>Advertising Manager</b>, Femazo Pharmaceutical · Remote</p></div>
     <div><span>2023 – 2024</span><p><b>HR Assistant</b>, Potter's Hand Foundation: recruited and onboarded 40+ staff</p></div>
     <div><span>2022 – 2023</span><p><b>Executive Support</b>, MusicCareers: schedules, communications and tour logistics</p></div>
