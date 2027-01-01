@@ -248,7 +248,7 @@ const store={
  },
  decisions:{},reminders:{},
  trips:{p1:{dest:'Accra, Ghana',depart:_D(2),departTime:'07:40',ret:_D(5),flight:'KP 54 LOS to ACC 07:40',hotel:'Kempinski (pending approval)',notes:'Two client meetings, one site visit.',ck:{flights:true},by:'ea',createdAt:_now,updatedAt:_now}},
- bulletins:{b1:{date:_D(0),headline:'Solar tender opens in northern Nigeria',body:'Sample bulletin text.',by:'ea',createdAt:_now,updatedAt:_now}},
+ bulletins:{b1:{date:_D(0),headline:'Sample headline: markets open higher',body:'Sample bulletin text.',by:'ea',createdAt:_now,updatedAt:_now}},
  activity:{a1:{at:_now,who:'principal',text:'asked: Buy an AirPods case'}}
 };
 const subs=[];const fire=()=>subs.forEach(f=>f());
@@ -568,7 +568,7 @@ const V={
  },
  brief(){
   const all=S.d.bulletins;const cur=all.find(b=>b.id===S.openB)||all[0];
-  return head('Daily bulletin','West Africa Energy & Infrastructure Bulletin. Paste today’s edition and publish it.')+
+  return head('Daily bulletin','Daily research brief. Paste today’s edition and publish it.')+
    `<details class="add"${!all.some(b=>b.date===today())?' open':''}><summary>+ Publish a bulletin</summary><form class="form" data-form="bulletin">
     <label>Date<input type="date" name="date" value="${today()}" required></label>
     <label class="half">Headline<input name="headline" maxlength="140"></label>
